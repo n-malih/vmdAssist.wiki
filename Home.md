@@ -1,4 +1,4 @@
-## vmdAssist "Build" menu:
+# vmdAssist "Build" menu:
 
 You can convert any sheet structure to a nanotube, nanotorus, spiral nanotube, or spiral sheet using vmdAssist. Here is a simple step-by-step instruction on how to make these structures with vmdAssist.
 
