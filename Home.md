@@ -2,7 +2,7 @@
 
 You can convert any sheet structure to a nanotube, nanotorus, spiral nanotube, or spiral sheet using vmdAssist. Here is a simple step-by-step instruction on how to make these structures with vmdAssist.
 
-## Convert sheet structure to Nanotube:
+## Convert sheet structure to **Nanotube**:
 
 ### I) First method:
 
@@ -55,8 +55,17 @@ https://drive.google.com/file/d/1tCCcnFeXCDPevi0EzV2gBPCiHooHfCN_/view?usp=shari
     c) Select “Graphene\_5x20nm.pdb” from your computer and click on the “Open” button.  
     d) Change the file type to PDB from the list and click the “Load” button.  
     (You can also drag and drop the file into VMD to load it automatically.)
+
+![HtUY6np.png](https://iili.io/HtUY6np.png)
+
 2.  Open vmdAssist from the menu bar, “Externtions -> vmdAssist”
+
+![HtURrt2.png](https://iili.io/HtURrt2.png)
+
 3.  Click and select the loaded “Graphene\_5x20nm.pdb” file from the “Molecule list” in the vmdAssist window.
+
+![HtUYrtR.png](https://iili.io/HtUYrtR.png)
+
 4.  To build a nanotube from a sheet:  
     a) Go to the “Build” tap of vmdAssist  
     b) Select the “Sheet plane” (e.g., xy, because the graphene sheet for this example is in the xy plane).  
@@ -64,21 +73,34 @@ https://drive.google.com/file/d/1tCCcnFeXCDPevi0EzV2gBPCiHooHfCN_/view?usp=shari
     d) If you need some portion of a nanotube, change the “Arc” value. In this example, leave the “Arc” value at 360 to have a full nanotube.  
     e) Click on the “Nanotube” button to make a nanotube from the sheet.
 
-## Convert sheet structure to Nanotorus:
+![HtUYgwv.png](https://iili.io/HtUYgwv.png)
+
+
+## Convert sheet structure to **Nanotorus**:
 
 To build a nanotorus from a sheet, follow the above instructions for a nanotube, and just in the last step (I.6.e / II.4.e), click on the “Torus” button.
 
-Convert sheet structure to Spiral Nanotube:  
+![HtUcmCl.png](https://iili.io/HtUcmCl.png)
+
+
+## Convert sheet structure to **Spiral Nanotube**:  
 Creating a spiral nanotube has the same instructions as creating a nanotube, with some extra settings. For the last step (I.6 / II.4), do the following:  
 a) Go to the “Build” tab of vmdAssist and find the “Spiral Nanotube” section.  
 b) Enter the number of rings you need (e.g., 3).  
 c) Enter the distance between rings in angstrom units (e.g., 10).  
 d) Click on the “Build” button to convert the sheet to a spiral nanotube.
 
-## Convert sheet structure to Spiral Sheet:
+![HtUcDQ4.png](https://iili.io/HtUcDQ4.png)
+![HtUcpG2.png](https://iili.io/HtUcpG2.png)
+
+
+## Convert sheet structure to **Spiral Sheet**:
 
 Creating a spiral sheet has the same instructions as creating a nanotube, with some extra settings. For the last step (I.6 / II.4), do the following:  
 a) Go to the “Build” tab of vmdAssist and find the “Spiral Sheet” section.  
 b) Enter the number of rings you need (e.g., 3).  
 c) Enter the distance between rings in angstrom units (e.g., 10).  
 d) Click on the “Build” button to convert the sheet to a spiral sheet.
+
+![HtUcy4S.png](https://iili.io/HtUcy4S.png)
+![HtUcZTG.png](https://iili.io/HtUcZTG.png)
