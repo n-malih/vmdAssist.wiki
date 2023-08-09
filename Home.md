@@ -35,7 +35,7 @@ https://drive.google.com/file/d/19iqs7ERTZ0JWAqdtopxsydK2B5ZZREbk/view?usp=shari
 ![HtUReFn.png](https://iili.io/HtUReFn.png)
 
 6.  To build a nanotube from a sheet:  
-    a) Go to the “Build” tap of vmdAssist  
+    a) Go to the “Build” tab of vmdAssist  
     b) Select the “Sheet plane” (e.g., xy, because the generated MoS2 sheet in this example is in the xy plane).  
     c) Select your desired “Rolling direction” (because in this example, MoS2 is in the xy plane, so we have two options: x or y).  
     d) If you need some portion of a nanotube, change the “Arc” value. In this example, leave the “Arc” value at 360 to have a full nanotube.  
@@ -67,7 +67,7 @@ https://drive.google.com/file/d/1tCCcnFeXCDPevi0EzV2gBPCiHooHfCN_/view?usp=shari
 ![HtUYrtR.png](https://iili.io/HtUYrtR.png)
 
 4.  To build a nanotube from a sheet:  
-    a) Go to the “Build” tap of vmdAssist  
+    a) Go to the “Build” tab of vmdAssist  
     b) Select the “Sheet plane” (e.g., xy, because the graphene sheet for this example is in the xy plane).  
     c) Select your desired “Rolling direction” (because in this example, graphene is in the xy plane, we have two options: x or y).  
     d) If you need some portion of a nanotube, change the “Arc” value. In this example, leave the “Arc” value at 360 to have a full nanotube.  
