@@ -16,23 +16,23 @@ https://drive.google.com/file/d/19iqs7ERTZ0JWAqdtopxsydK2B5ZZREbk/view?usp=shari
     d) Change the file type to PDB from the list and click the “Load” button.  
     (You can also drag and drop the file into VMD to load it automatically.)
 
-![HtUR6nS.png](https://iili.io/HtUR6nS.png)
+![Load structure](https://i.postimg.cc/7YHcNSZn/I-1.png)
 
 2.  Open vmdAssist from the menu bar, “Externtions -> vmdAssist”
 
-![HtURrt2.png](https://iili.io/HtURrt2.png)
+![Open vmdAssist](https://i.postimg.cc/x8YZhzyY/I-2.png)
 
 3.  Click and select the loaded MoS2\_UnitCell.pdb file from the “Molecule list” in the vmdAssist window.
 
-![HtURS9f.png](https://iili.io/HtURS9f.png)
+![Selecting molecule](https://i.postimg.cc/q7hW30vf/I-3.png)
 
 4.  From the “Super Cell Builder” tab of the vmdAssist window, enter the desired length of the sheet for x and y directions (e.g., Lx: 50 and Ly: 100). Then click on “Generate” to extend the unit cell and make a sheet. It will add a new molecule.
 
-![HtURv8G.png](https://iili.io/HtURv8G.png)
+![Repeate structure](https://i.postimg.cc/MHDLSpdB/I-4.png)
 
 5.  Now select the newly created sheet from the “Molecule list”.
 
-![HtUReFn.png](https://iili.io/HtUReFn.png)
+![Select new structure](https://i.postimg.cc/YCjs5kg4/I-5.png)
 
 6.  To build a nanotube from a sheet:  
     a) Go to the “Build” tab of vmdAssist  
@@ -41,7 +41,7 @@ https://drive.google.com/file/d/19iqs7ERTZ0JWAqdtopxsydK2B5ZZREbk/view?usp=shari
     d) If you need some portion of a nanotube, change the “Arc” value. In this example, leave the “Arc” value at 360 to have a full nanotube.  
     e) Click on the “Nanotube” button to make a nanotube from the sheet.
 
-![HtURkas.png](https://iili.io/HtURkas.png)
+![Click on Nanotube button](https://i.postimg.cc/3JtqfWy5/I-6.png)
 
 
 ### II) Second method:
@@ -56,15 +56,15 @@ https://drive.google.com/file/d/1tCCcnFeXCDPevi0EzV2gBPCiHooHfCN_/view?usp=shari
     d) Change the file type to PDB from the list and click the “Load” button.  
     (You can also drag and drop the file into VMD to load it automatically.)
 
-![HtUY6np.png](https://iili.io/HtUY6np.png)
+![Load strucutre](https://i.postimg.cc/TwvN5Dsm/II-1.png)
 
 2.  Open vmdAssist from the menu bar, “Externtions -> vmdAssist”
 
-![HtURrt2.png](https://iili.io/HtURrt2.png)
+![Open vmdAssist](https://i.postimg.cc/x8YZhzyY/I-2.png)
 
 3.  Click and select the loaded “Graphene\_5x20nm.pdb” file from the “Molecule list” in the vmdAssist window.
 
-![HtUYrtR.png](https://iili.io/HtUYrtR.png)
+![Selecting molecule](https://i.postimg.cc/d0yS0B5w/II-3.png)
 
 4.  To build a nanotube from a sheet:  
     a) Go to the “Build” tab of vmdAssist  
@@ -73,14 +73,14 @@ https://drive.google.com/file/d/1tCCcnFeXCDPevi0EzV2gBPCiHooHfCN_/view?usp=shari
     d) If you need some portion of a nanotube, change the “Arc” value. In this example, leave the “Arc” value at 360 to have a full nanotube.  
     e) Click on the “Nanotube” button to make a nanotube from the sheet.
 
-![HtUYgwv.png](https://iili.io/HtUYgwv.png)
+![Click on Nanotube button](https://i.postimg.cc/t4fMyftB/II-4.png)
 
 
 ## Convert sheet structure to **Nanotorus**:
 
 To build a nanotorus from a sheet, follow the above instructions for a nanotube, and just in the last step (I.6.e / II.4.e), click on the “Torus” button.
 
-![HtUcmCl.png](https://iili.io/HtUcmCl.png)
+![Click on Torus button](https://i.postimg.cc/g20CG392/B.png)
 
 
 ## Convert sheet structure to **Spiral Nanotube**:  
@@ -90,8 +90,8 @@ b) Enter the number of rings you need (e.g., 3).
 c) Enter the distance between rings in angstrom units (e.g., 10).  
 d) Click on the “Build” button to convert the sheet to a spiral nanotube.
 
-![HtUcDQ4.png](https://iili.io/HtUcDQ4.png)
-![HtUcpG2.png](https://iili.io/HtUcpG2.png)
+![Click on Build button](https://i.postimg.cc/8znqcsDB/C-a.png)
+![Spiral strucutre](https://i.postimg.cc/zDS6Wx8f/C-b.png)
 
 
 ## Convert sheet structure to **Spiral Sheet**:
@@ -102,5 +102,5 @@ b) Enter the number of rings you need (e.g., 3).
 c) Enter the distance between rings in angstrom units (e.g., 10).  
 d) Click on the “Build” button to convert the sheet to a spiral sheet.
 
-![HtUcy4S.png](https://iili.io/HtUcy4S.png)
-![HtUcZTG.png](https://iili.io/HtUcZTG.png)
+![Click on Build button](https://i.postimg.cc/jjpm69DD/D-a.png)
+![Spiral sheet structure](https://i.postimg.cc/LXj7xTPN/D-b.png)
